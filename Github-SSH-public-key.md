@@ -15,6 +15,7 @@ Navigate to this folder: `cd ~/.ssh`
 Take a look at the files there: `ls -al` (`ls` is short for list, `-al` are options to show all properties and show hidden files)
 
 The public key: `cat id_rsa.pub` (tell the world)
+
 The private key: `cat id_rsa` (keep private)
 
 ### Settings on Github
