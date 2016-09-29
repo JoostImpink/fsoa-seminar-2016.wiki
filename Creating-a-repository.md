@@ -11,7 +11,7 @@
 
 ### Add a readme.md
 
-`.md` is mark-down format (as opposed to `mark up` as in HTML), see [the markdown cheat sheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
+`.md` is mark-down format (as opposed to `mark up` as in HTML), see [the markdown cheat sheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf), and the [imoji cheat sheet](http://www.webpagefx.com/tools/emoji-cheat-sheet/)
 
 Click on 'include a README' to add a readme file.
 
