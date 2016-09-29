@@ -28,3 +28,8 @@ Display file contents: `cat myfile.log`
 
 Delete a file: `rm myfile.log`
 
+### WRDS Manual
+
+Link to [WRDS Cloud Manual](https://wrds-web.wharton.upenn.edu/wrds/support/Accessing%20and%20Manipulating%20the%20Data/_009WRDS%20Cloud%20Manual.cfm)
+
+
