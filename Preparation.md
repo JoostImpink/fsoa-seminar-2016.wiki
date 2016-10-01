@@ -8,7 +8,7 @@ To prepare for the seminar, please register for accounts:
 Please install the following software:
 - MoboXTerm (required), the home edition (installer) on the right: http://mobaxterm.mobatek.net/download-home-edition.html
 - Recommended: Sublime text editor, https://www.sublimetext.com/3
-- Optional: Cygwin (optional), [https://www.cygwin.com/](https://www.cygwin.com/) When running setup, you can install packages (select `git`). Packages can also be installed later, so you may want to keep the setup.exe file in a convenient place.
+- Optional: Cygwin (Linux emulator for Windows), [https://www.cygwin.com/](https://www.cygwin.com/) - ehen running setup, you can install packages (select `git`) (packages can also be installed later, so you may want to keep the setup.exe file in a convenient place)
 
 
 
