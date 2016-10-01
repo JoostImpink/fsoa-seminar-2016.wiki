@@ -1,4 +1,4 @@
-#Github SSH public key
+#Public-key encryption - provide WRDS public key on Github
 
 ### Public-key encryption
 
