@@ -2,12 +2,25 @@
 
 ###Preparation
 
-Make sure you have a WRDS account, you can register one at [wrds]( https://wrds-web.wharton.upenn.edu/wrds/) (may take a few days).
+Please make sure you have a github account, FSOA Slack account and WRDS account, and have the necessary software installed (MobaXTerm is required, the text editor Sublime and Linux emulator Cygwin are recommended). See [preparation] (https://github.com/JoostImpink/fsoa-seminar-2016/wiki/Preparation). 
 
-There is no reading, but I ask that you install terminal client MobaXTerm.
-Download the home edition (installer) on the right: http://mobaxterm.mobatek.net/download-home-edition.html
+### Topics
 
-Please also register an account with github ([www.github.com](http://www.github.com)). I also recommend installing Sublime text editor, available at [Sublime](https://www.sublimetext.com/3).
+In the seminar, I will give a quick overview of (archival) accounting research methods/data. Most time we will spend on:
+
+- How to use software versioning and collaboration tool git, and corresponding website github
+- How to remotely work on WRDS with SSH, but still using text editors on your pc
+- How to set up your WRDS account so that it can directly connect to Github
+
+### Resources
+
+Resources are on:
+
+- Network drive S: `S:\_Joost\2016_git_wrds_oct_ufl`
+- Slack:http://fsoa.slack.com   
+- Github repository [https://github.com/JoostUF/fsoa-seminar-2016](https://github.com/JoostUF/fsoa-seminar-2016)
+
+
 
 
 
