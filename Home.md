@@ -17,7 +17,7 @@ In the seminar, I will give a quick overview of (archival) accounting research m
 Resources are on:
 
 - Network drive S: `S:\_Joost\2016_git_wrds_oct_ufl`
-- Slack:http://fsoa.slack.com   
+- Slack: [http://fsoa.slack.com](http://fsoa.slack.com)   
 - Github repository [https://github.com/JoostUF/fsoa-seminar-2016](https://github.com/JoostUF/fsoa-seminar-2016)
 
 
