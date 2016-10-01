@@ -26,16 +26,5 @@ Your repository now consists of the readme.md file.
 
 ![](https://github.com/JoostImpink/fsoa-seminar-2016/blob/master/wiki_images/github_new_repository5.png)
 
-### Clone instructions
-
-We will be cloning the repository on WRDS. Github provides the link (copy the SSH link).
-
-![](https://github.com/JoostImpink/fsoa-seminar-2016/blob/master/wiki_images/github_new_repository6.png)
-
-### Clone on WRDS
-
-Log in to WRDS with MobaXTerm, and type `ssh clone git@github.com:JoostImpink/mynewrepository.git` (using your repository name). This uses SSH, so your WRDS SSH public key needs to be included in your SSH keys on Github.
-
-![](https://github.com/JoostImpink/fsoa-seminar-2016/blob/master/wiki_images/github_new_repository7.png)
 
 
