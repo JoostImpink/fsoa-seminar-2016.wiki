@@ -4,7 +4,7 @@
 
 ##Topics
 
-- Create a github repository (wiki: creating a repository)
+- [Creating a Github repository](https://github.com/JoostImpink/fsoa-seminar-2016/wiki/Creating-a-Github-repository)
 - Github tickets, wiki, projects
 - Public key encryption (wiki: Github SSH public key)
 - Create an SSH WRDS session with MobaXTerm (wiki: MobaXTerm)
