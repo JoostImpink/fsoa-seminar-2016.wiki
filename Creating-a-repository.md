@@ -7,7 +7,6 @@
 ### Provide name, description
 
 ![](https://github.com/JoostImpink/fsoa-seminar-2016/blob/master/wiki_images/github_new_repository2.png)
-![](https://github.com/JoostImpink/fsoa-seminar-2016/blob/master/wiki_images/github_new_repository3.png)
 
 ### Add a readme.md
 
