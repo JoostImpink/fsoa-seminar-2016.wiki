@@ -1,4 +1,4 @@
-## MobaXTerm
+## Create an SSH WRDS session with MobaXTerm
 
 ### Installing
 
