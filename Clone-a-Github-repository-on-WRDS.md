@@ -1,4 +1,4 @@
-# Clone a Github repository on WRDS
+## Clone a Github repository on WRDS
 
 ### Clone instructions
 
