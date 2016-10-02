@@ -4,11 +4,11 @@
 
 Please make sure you have a github account, FSOA Slack account and WRDS account, and have the necessary software installed (MobaXTerm is required, the text editor Sublime and Linux emulator Cygwin are recommended). See [preparation] (https://github.com/JoostImpink/fsoa-seminar-2016/wiki/Preparation). 
 
-### Topics
+### Seminar Topics
 
 In the seminar, I will give a quick overview of (archival) accounting research methods/data. Most time we will spend on:
 
-- How to use software versioning and collaboration tool git, and corresponding website github
+- How to use software versioning and collaboration tool git, and corresponding website [www.github.com](https://www.github.com)
 - How to remotely work on WRDS with SSH, but still using text editors on your pc
 - How to set up your WRDS account so that it can directly connect to Github
 
