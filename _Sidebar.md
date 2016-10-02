@@ -10,7 +10,6 @@
 - [WRDS SSH: Common commands](https://github.com/JoostImpink/fsoa-seminar-2016/wiki/Common-Unix-commands)
 - [Public-key encryption](https://github.com/JoostImpink/fsoa-seminar-2016/wiki/Public-key-encryption)
 - [Clone a Github repository on WRDS](https://github.com/JoostImpink/fsoa-seminar-2016/wiki/Clone-a-Github-repository-on-WRDS)
-- WRDS SSH: SAS jobs
 - Working with the master branch (git add, commit, push) 
 - Using branches (git branch, merge)
 
