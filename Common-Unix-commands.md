@@ -1,4 +1,4 @@
-#Common Unix commands
+##Common Unix commands
 
 ### Navigating
 
@@ -25,6 +25,8 @@ Create an empty file: `touch mynewfile`
 Run a sas program: `qsas myfile.sas`
 
 Display file contents: `cat myfile.log`
+
+Display the first lines of a file: `head myfile.log`
 
 Delete a file: `rm myfile.log`
 
