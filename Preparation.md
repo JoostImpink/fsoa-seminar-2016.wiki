@@ -1,4 +1,4 @@
-###Preparation
+##Preparation
 
 To prepare for the seminar, please register for accounts: 
 - [www.github.com](www.github.com) 
