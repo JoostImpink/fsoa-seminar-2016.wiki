@@ -2,7 +2,7 @@
 
 - [Preparation](https://github.com/JoostImpink/fsoa-seminar-2016/wiki/Preparation)
 
-##Topics
+##Seminar Topics
 
 - [Creating a Github repository](https://github.com/JoostImpink/fsoa-seminar-2016/wiki/Creating-a-Github-repository)
 - Github tickets, wiki, projects
