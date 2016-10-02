@@ -1,4 +1,4 @@
-#Creating a repository
+##Creating a repository
 
 ### Create a new repository
 
