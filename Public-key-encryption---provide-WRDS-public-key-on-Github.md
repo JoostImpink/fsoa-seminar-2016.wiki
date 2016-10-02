@@ -1,4 +1,4 @@
-#Public-key encryption - provide WRDS public key on Github
+##Public-key encryption - provide WRDS public key on Github
 
 ### Public-key encryption
 
