@@ -2,7 +2,7 @@
 
 ### Getting the status of git
 
-To see what files have changed, and if there are changes ready to be committed: `git status`. Make sure you have navigated in the project folder.
+To see what files have changed, and if there are changes ready to be committed: `git status`. Make sure you have navigated in the project folder (`pwd` will give the path of the current folder).
 
 ### Pull in changes
 
