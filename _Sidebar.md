@@ -11,5 +11,5 @@
 - [Public-key encryption](https://github.com/JoostImpink/fsoa-seminar-2016/wiki/Public-key-encryption)
 - [Clone a Github repository on WRDS](https://github.com/JoostImpink/fsoa-seminar-2016/wiki/Clone-a-Github-repository-on-WRDS)
 - [Working with the master branch](https://github.com/JoostImpink/fsoa-seminar-2016/wiki/Working-with-the-master-branch)
-- Using branches (git branch, merge)
+- [Using branches](https://github.com/JoostImpink/fsoa-seminar-2016/wiki/Using-branches)
 
