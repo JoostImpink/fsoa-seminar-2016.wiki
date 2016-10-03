@@ -50,13 +50,15 @@ proc sort data=a_firms; by gvkey fyear;run;
 /* Filter firms */
 data b_strongfirms;
 set a_firms;
-/* Get previous year sales using IFN function: IFN (condition, value if true, value if false, value if missing) 
-  Period (.) means missing, so if the gvkey is not the same, and fyear is not the next year, set sale_lag to missing
+/* Get previous year sales using IFN function: IFN (condition, value if true, 
+value if false, value if missing). Period (.) means missing, so if the gvkey is 
+not the same, and fyear is not the next year, set sale_lag to missing
 */
 sale_lag = ifn(gvkey=lag(gvkey) and fyear=lag(fyear)+1, lag(sale), . );  
 /* Positive sale_lag, positive assets */
 if sale_lag > 0 and at > 0;
-/* Non-missing net income, assets, (lagged) sales, stock price or #shares. cmiss function computes #missing variables */
+/* Non-missing net income, assets, (lagged) sales, stock price or #shares. 
+cmiss function computes #missing variables */
 if cmiss ( of ni at sale sale_lag prcc_f csho) eq 0;
 /* Minimum market cap */
 if prcc_f * csho > 1000;
