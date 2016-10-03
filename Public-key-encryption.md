@@ -22,4 +22,4 @@ The private key: `cat id_rsa` (keep private)
 
 Login to your github account, and select 'Settings' (dropdown top right). In settings, select 'SSH and PGP keys'. Select 'New SSH Key', and paste the public key.
 
-Now you can use WRDS to make changes to github repositories on your behalf.
+Now you can use SSH on WRDS' servers and work with your github repositories without needing to type passwords.
