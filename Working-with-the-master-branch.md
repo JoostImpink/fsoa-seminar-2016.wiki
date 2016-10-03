@@ -24,7 +24,7 @@ To check how a file is different from the repository (before committing): `git d
 
 If you have made changes to a file that you want to discard, use git checkout. For example, if you changed somecode.sas, and want to undo these changes, type `git checkout somecode.sas`.
 
-If you have already added the changes (with git add somecode.sas), then do `git reset HEAD somecode.sas` followed by `git checkout somecode.sas`.
+If you have already added the changes (with `git add somecode.sas`), then do `git reset HEAD somecode.sas` followed by `git checkout somecode.sas`.
 
 ### Example
 
