@@ -2,7 +2,7 @@
 
 ### Public-key encryption
 
-Public-key encryption allows identification without the use of passwords. The mechanism is based on a keypair: a private key and a public key (the private key are large prime numbers that are close-to-impossible to derive from the public key).
+Public-key encryption allows identification without the use of passwords. The mechanism is based on a keypair: a private key and a public key (the private key consists of large prime numbers that are close-to-impossible to derive from the public key).
 
 Some further explanation is here [public-key encryption for non-geeks](https://blog.vrypan.net/2013/08/28/public-key-cryptography-for-non-geeks/)
 
